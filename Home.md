@@ -16,3 +16,11 @@ This file answers one question: what are the rules? No AI decisions here, just p
 - getLegalMoves — what moves are actually allowed right now?
 - isGameOver — is the game finished?
 
+# # After a player plays a move, 5 things need to be updated in order:
+
+1. Place the piece — put currentPlayer into the cell that was played
+2. Check if that small board is now won — if yes, update isWon, winner, and bigBoard
+3. Check if the big board is now won — if yes, the game is over
+4. Calculate the next forced board — the cell position inside the small board tells you which small board the next player goes to
+5. Switch the current player — X becomes O, O becomes X
+
