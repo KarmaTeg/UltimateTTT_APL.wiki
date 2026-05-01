@@ -9,8 +9,8 @@ Three things, and only three:
 ### # What is GameRules.h for?
 This file answers one question: what are the rules? No AI decisions here, just pure rule enforcement. It will contain 4 functions:
 
-checkWin — did someone win a small board? Or the big board?
-playMove — apply a move to the game state, update everything
-getLegalMoves — what moves are actually allowed right now?
-isGameOver — is the game finished?
+- checkWin — did someone win a small board? Or the big board?
+- playMove — apply a move to the game state, update everything
+- getLegalMoves — what moves are actually allowed right now?
+- isGameOver — is the game finished?
 
